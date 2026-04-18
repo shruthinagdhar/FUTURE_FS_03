@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FORME Studio | Luxury Interior Design · Hyderabad</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,700;1,300;1,400&family=DM+Sans:wght@200;300;400;500&family=Italiana&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="ldr-logo">
+    <span>F</span><span>O</span><span>R</span><span>M</span><span>E</span>
+  </div>
+  <div class="ldr-line"></div>
+  <div class="ldr-pct" id="ldr-num">Loading experience…</div>
+</div>
+
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+
+<!-- BACK TO TOP -->
+<div id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+</div>
+
+<!-- WHATSAPP -->
+<div class="wa-float">
+  <div class="wa-tip">Chat on WhatsApp</div>
+  <a class="wa-btn" href="https://wa.me/914045678901?text=Hello%20FORME%20Studio!" target="_blank">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+
+<!-- MOBILE MENU -->
+<div id="mobile-menu">
+  <span id="menu-close" onclick="closeMobileMenu()">✕</span>
+  <a href="#about" onclick="closeMobileMenu()">About</a>
+  <a href="#services" onclick="closeMobileMenu()">Services</a>
+  <a href="#portfolio" onclick="closeMobileMenu()">Projects</a>
+  <a href="#quiz" onclick="closeMobileMenu()">Style Quiz</a>
+  <a href="#team" onclick="closeMobileMenu()">Team</a>
+  <a href="#location" onclick="closeMobileMenu()">Location</a>
+  <a href="#cta" onclick="closeMobileMenu()" style="color:var(--gold-light);">Enquire →</a>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a class="nav-brand" href="#">F<em>O</em>RME</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Projects</a></li>
+    <li><a href="#quiz">Style Quiz</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#location">Location</a></li>
+    <li><a href="#cta" class="nav-cta">Enquire</a></li>
+  </ul>
+  <div class="nav-hamburger" onclick="openMobileMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════
+     HERO — Slideshow
+════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-slides" id="heroSlides">
+    <div class="hero-slide active">
+      <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1600&q=85&auto=format&fit=crop" alt="Luxury living room">
+    </div>
+    <div class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=1600&q=85&auto=format&fit=crop" alt="Contemporary interior">
+    </div>
+    <div class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=1600&q=85&auto=format&fit=crop" alt="Luxury bedroom">
+    </div>
+    <div class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1600&q=85&auto=format&fit=crop" alt="Designer kitchen">
+    </div>
+  </div>
+  <div class="hero-vignette"></div>
+  <div class="hero-slide-dots" id="heroDotsWrap"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Hyderabad's Most Celebrated Studio</div>
+    <h1 class="hero-h1">
+      Where<br>
+      <span class="outline-text">Space</span><br>
+      Becomes <em>Art</em>
+    </h1>
+    <p class="hero-sub">We craft interiors that breathe — merging timeless proportion with living materials, restraint with richness, and function with profound beauty.</p>
+    <div class="hero-btns">
+      <a href="#services" class="btn-gold">Explore Services</a>
+      <a href="#quiz" class="btn-ghost">Take Style Quiz</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="hs-line"></div>
+    <div class="hs-text">Scroll</div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-bar">
+  <div class="marquee-track">
+    <span class="marquee-item">Living Spaces</span>
+    <span class="marquee-item">Luxury Bedrooms</span>
+    <span class="marquee-item">Designer Kitchens</span>
+    <span class="marquee-item">Spa Bathrooms</span>
+    <span class="marquee-item">Home Offices</span>
+    <span class="marquee-item">Outdoor Living</span>
+    <span class="marquee-item">Commercial Spaces</span>
+    <span class="marquee-item">3D Visualization</span>
+    <span class="marquee-item">Mood Board Design</span>
+    <span class="marquee-item">Fine Material Sourcing</span>
+    <span class="marquee-item">Living Spaces</span>
+    <span class="marquee-item">Luxury Bedrooms</span>
+    <span class="marquee-item">Designer Kitchens</span>
+    <span class="marquee-item">Spa Bathrooms</span>
+    <span class="marquee-item">Home Offices</span>
+    <span class="marquee-item">Outdoor Living</span>
+    <span class="marquee-item">Commercial Spaces</span>
+    <span class="marquee-item">3D Visualization</span>
+    <span class="marquee-item">Mood Board Design</span>
+    <span class="marquee-item">Fine Material Sourcing</span>
+  </div>
+</div>
+
+<!-- AWARD STRIP -->
+<div class="award-strip reveal">
+  <div class="award-item"><span class="aw-icon">🏆</span><span class="aw-text">AD100 Hyderabad 2024</span></div>
+  <div class="award-sep"></div>
+  <div class="award-item"><span class="aw-icon">🎖️</span><span class="aw-text">Elle Décor Award 2023</span></div>
+  <div class="award-sep"></div>
+  <div class="award-item"><span class="aw-icon">⭐</span><span class="aw-text">Best Studio Telangana 2023</span></div>
+  <div class="award-sep"></div>
+  <div class="award-item"><span class="aw-icon">🌿</span><span class="aw-text">Sustainable Design Certified</span></div>
+  <div class="award-sep"></div>
+  <div class="award-item"><span class="aw-icon">🔑</span><span class="aw-text">240+ Projects Delivered</span></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-gallery reveal-left">
+    <div class="ag-top">
+      <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&q=85&auto=format&fit=crop" alt="Interior design">
+    </div>
+    <div class="ag-bot">
+      <div class="ag-cell">
+        <img src="https://images.unsplash.com/photo-1560448204-603b3fc33ddc?w=500&q=85&auto=format&fit=crop" alt="Design detail">
+      </div>
+      <div class="ag-cell">
+        <img src="https://images.unsplash.com/photo-1616137466211-f939a420be84?w=500&q=85&auto=format&fit=crop" alt="Luxury space">
+      </div>
+    </div>
+  </div>
+  <div class="about-content reveal-right">
+    <div class="about-tag">About Forme Studio</div>
+    <h2 class="about-h2">Twelve years of<br><em>considered design</em></h2>
+    <p class="about-body">Founded in 2013, FORME Studio has been shaping the homes and offices of Hyderabad's most discerning clients. We believe that great interiors emerge from a deep understanding of how people live — not from trends, but from timeless principles of proportion, material, and light.</p>
+    <div class="about-pillars">
+      <div class="pillar reveal"><div class="pillar-num">01</div><div class="pillar-name">Bespoke Design</div><div class="pillar-desc">Every project is built around your life — your rhythms, your taste, your story.</div></div>
+      <div class="pillar reveal"><div class="pillar-num">02</div><div class="pillar-name">Fine Materials</div><div class="pillar-desc">We source rare stones, artisan textiles, and handcrafted furniture from global ateliers.</div></div>
+      <div class="pillar reveal"><div class="pillar-num">03</div><div class="pillar-name">Turnkey Delivery</div><div class="pillar-desc">From first sketch to final cushion — every detail managed with precision.</div></div>
+      <div class="pillar reveal"><div class="pillar-num">04</div><div class="pillar-name">Post-Project Care</div><div class="pillar-desc">Our relationship doesn't end at handover. We're here for every season after.</div></div>
+    </div>
+    <div class="about-counter">
+      <div class="ac"><div class="ac-n" data-target="240">0</div><div class="ac-l">Projects</div></div>
+      <div class="ac"><div class="ac-n" data-target="12">0</div><div class="ac-l">Years</div></div>
+      <div class="ac"><div class="ac-n" data-target="18">0</div><div class="ac-l">Awards</div></div>
+      <div class="ac"><div class="ac-n" data-target="98">0</div><div class="ac-l">% On Time</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section id="transform">
+  <div class="sec-top reveal">
+    <div class="sec-tag">The Transformation</div>
+    <h2 class="sec-h2" style="color:var(--white);">Before &amp; <em style="color:var(--gold-pale);">After</em></h2>
+  </div>
+  <div class="ba-wrapper reveal">
+    <div class="ba-container" id="baContainer">
+      <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=900&q=80&auto=format&fit=crop" alt="After">
+      <div class="ba-after" id="baAfter">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=900&q=80&auto=format&fit=crop" alt="Before" style="filter:grayscale(.6) brightness(.6);">
+      </div>
+      <div class="ba-divider" id="baDivider"></div>
+    </div>
+    <div class="ba-labels"><span>Before</span><span>After by FORME Studio</span></div>
+  </div>
+</section>
+
+<!-- MATERIAL PALETTE -->
+<section id="materials">
+  <div class="sec-top reveal">
+    <div class="sec-tag">Our Palette</div>
+    <h2 class="sec-h2" style="color:var(--white);">Material <em style="color:var(--gold-pale);">Library</em></h2>
+  </div>
+  <div class="mat-grid reveal">
+    <div class="mat-swatch"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80&auto=format&fit=crop" alt="Marble"><div class="mat-overlay"></div><div class="mat-info"><div class="mat-name">Calacatta Marble</div><div class="mat-origin">Carrara, Italy</div></div><div class="mat-top-label">Stone</div></div>
+    <div class="mat-swatch"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=400&q=80&auto=format&fit=crop" alt="Teak Wood"><div class="mat-overlay"></div><div class="mat-info"><div class="mat-name">Aged Teak</div><div class="mat-origin">Myanmar</div></div><div class="mat-top-label">Wood</div></div>
+    <div class="mat-swatch"><img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=400&q=80&auto=format&fit=crop" alt="Linen Fabric"><div class="mat-overlay"></div><div class="mat-info"><div class="mat-name">Belgian Linen</div><div class="mat-origin">Belgium</div></div><div class="mat-top-label">Fabric</div></div>
+    <div class="mat-swatch"><img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=400&q=80&auto=format&fit=crop" alt="Brass"><div class="mat-overlay"></div><div class="mat-info"><div class="mat-name">Brushed Brass</div><div class="mat-origin">Custom Atelier</div></div><div class="mat-top-label">Metal</div></div>
+    <div class="mat-swatch"><img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=400&q=80&auto=format&fit=crop" alt="Velvet"><div class="mat-overlay"></div><div class="mat-info"><div class="mat-name">Crushed Velvet</div><div class="mat-origin">France</div></div><div class="mat-top-label">Textile</div></div>
+    <div class="mat-swatch"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&q=80&auto=format&fit=crop" alt="Concrete"><div class="mat-overlay"></div><div class="mat-info"><div class="mat-name">Micro-Cement</div><div class="mat-origin">Germany</div></div><div class="mat-top-label">Surface</div></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="sec-top reveal">
+    <div class="sec-tag">What We Do</div>
+    <h2 class="sec-h2">Our <em>Services</em></h2>
+  </div>
+  <div class="svc-filters reveal">
+    <button class="svc-filter active" onclick="filterSvc(this,'all')">All Spaces</button>
+    <button class="svc-filter" onclick="filterSvc(this,'residential')">Residential</button>
+    <button class="svc-filter" onclick="filterSvc(this,'commercial')">Commercial</button>
+    <button class="svc-filter" onclick="filterSvc(this,'outdoor')">Outdoor</button>
+    <button class="svc-filter" onclick="filterSvc(this,'kitchen')">Kitchens</button>
+    <button class="svc-filter" onclick="filterSvc(this,'wellness')">Wellness</button>
+  </div>
+
+  <!-- LIVING & LOUNGE -->
+  <div class="svc-cat-block" data-category="residential">
+    <div class="svc-cat-header"><div class="svc-cat-title">Living &amp; <em>Lounge</em> Spaces</div><div class="svc-cat-count">6 Services</div></div>
+    <div class="services-grid reveal">
+      <div class="svc-card" data-cat="residential"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700&q=85&auto=format&fit=crop" alt="Grand Living Room"><div class="svc-badge">Most Popular</div><div class="svc-rating">★ 4.9 · 48</div></div><div class="svc-label"><div class="svc-label-title">Grand Living Rooms</div><div class="svc-label-sub">From ₹8L · 6–10 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Signature Service</div><div class="svc-title">Grand Living Room</div><div class="svc-desc">Bespoke joinery, curated art and layered lighting schemes that balance grandeur with warmth.</div><div class="svc-meta"><div class="svc-price">From ₹8,00,000</div><div class="svc-duration">6–10 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="residential"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=700&q=85&auto=format&fit=crop" alt="Contemporary Lounge"><div class="svc-rating">★ 4.8 · 32</div></div><div class="svc-label"><div class="svc-label-title">Contemporary Lounges</div><div class="svc-label-sub">From ₹6L · 5–8 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Modern Living</div><div class="svc-title">Contemporary Lounge</div><div class="svc-desc">Clean lines, premium upholstery and a curated material palette for a modern sensibility.</div><div class="svc-meta"><div class="svc-price">From ₹6,00,000</div><div class="svc-duration">5–8 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="residential"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=700&q=85&auto=format&fit=crop" alt="Open Plan"><div class="svc-rating">★ 4.7 · 19</div></div><div class="svc-label"><div class="svc-label-title">Open Plan Living</div><div class="svc-label-sub">From ₹10L · 8–12 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Spatial Design</div><div class="svc-title">Open Plan Living</div><div class="svc-desc">Thoughtfully zoned open layouts that unite cooking, dining and relaxing in harmonious flow.</div><div class="svc-meta"><div class="svc-price">From ₹10,00,000</div><div class="svc-duration">8–12 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="residential"><div class="svc-art"><img src="https://images.unsplash.com/photo-1616137466211-f939a420be84?w=700&q=85&auto=format&fit=crop" alt="Drawing Room"><div class="svc-rating">★ 4.9 · 14</div></div><div class="svc-label"><div class="svc-label-title">Formal Drawing Rooms</div><div class="svc-label-sub">From ₹9L · 7–11 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Classic Elegance</div><div class="svc-title">Formal Drawing Room</div><div class="svc-desc">Traditional proportions reinterpreted in luxurious materials — the art of receiving guests beautifully.</div><div class="svc-meta"><div class="svc-price">From ₹9,00,000</div><div class="svc-duration">7–11 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="residential"><div class="svc-art"><img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=700&q=85&auto=format&fit=crop" alt="Family Room"><div class="svc-rating">★ 4.8 · 27</div></div><div class="svc-label"><div class="svc-label-title">Family Rooms</div><div class="svc-label-sub">From ₹5L · 4–7 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Everyday Living</div><div class="svc-title">Family Room Design</div><div class="svc-desc">Durable, beautiful and child-friendly — a space where every family member feels at home.</div><div class="svc-meta"><div class="svc-price">From ₹5,00,000</div><div class="svc-duration">4–7 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="residential"><div class="svc-art"><img src="https://images.unsplash.com/photo-1560448204-603b3fc33ddc?w=700&q=85&auto=format&fit=crop" alt="Media Lounge"><div class="svc-badge new">New</div><div class="svc-rating">★ 4.6 · 11</div></div><div class="svc-label"><div class="svc-label-title">Media &amp; TV Lounges</div><div class="svc-label-sub">From ₹4L · 3–6 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Entertainment Design</div><div class="svc-title">Media Lounge</div><div class="svc-desc">Acoustic panels, integrated AV systems and cocoon seating for the ultimate home cinema.</div><div class="svc-meta"><div class="svc-price">From ₹4,00,000</div><div class="svc-duration">3–6 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+    </div>
+  </div>
+
+  <!-- BEDROOMS -->
+  <div class="svc-cat-block" data-category="residential">
+    <div class="svc-cat-header"><div class="svc-cat-title">Bedrooms &amp; <em>Suites</em></div><div class="svc-cat-count">5 Services</div></div>
+    <div class="services-grid reveal">
+      <div class="svc-card" data-cat="residential"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=700&q=85&auto=format&fit=crop" alt="Master Bedroom"><div class="svc-badge">Bestseller</div><div class="svc-rating">★ 4.8 · 36</div></div><div class="svc-label"><div class="svc-label-title">Master Bedrooms</div><div class="svc-label-sub">From ₹6L · 5–8 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Sanctuary Design</div><div class="svc-title">Master Bedrooms</div><div class="svc-desc">Custom headboards, walk-in wardrobe systems and circadian lighting for perfect rest.</div><div class="svc-meta"><div class="svc-price">From ₹6,00,000</div><div class="svc-duration">5–8 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="residential"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=700&q=85&auto=format&fit=crop" alt="Luxury Suite"><div class="svc-badge premium">Premium</div><div class="svc-rating">★ 5.0 · 9</div></div><div class="svc-label"><div class="svc-label-title">Luxury Suites</div><div class="svc-label-sub">From ₹14L · 8–14 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Ultra Luxury</div><div class="svc-title">Luxury Suite</div><div class="svc-desc">Hotel-grade suites with dressing rooms, private sitting areas and handcrafted artisan finishes.</div><div class="svc-meta"><div class="svc-price">From ₹14,00,000</div><div class="svc-duration">8–14 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="residential"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=700&q=85&auto=format&fit=crop" alt="Guest Bedroom"><div class="svc-rating">★ 4.7 · 22</div></div><div class="svc-label"><div class="svc-label-title">Guest Bedrooms</div><div class="svc-label-sub">From ₹3.5L · 3–5 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Hospitality Design</div><div class="svc-title">Guest Bedroom</div><div class="svc-desc">Create a welcoming retreat — thoughtfully furnished, elegantly detailed.</div><div class="svc-meta"><div class="svc-price">From ₹3,50,000</div><div class="svc-duration">3–5 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="residential"><div class="svc-art"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=700&q=85&auto=format&fit=crop" alt="Kids Room"><div class="svc-badge new">Kids</div><div class="svc-rating">★ 4.9 · 17</div></div><div class="svc-label"><div class="svc-label-title">Children's Rooms</div><div class="svc-label-sub">From ₹2.5L · 3–4 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Playful Design</div><div class="svc-title">Children's Rooms</div><div class="svc-desc">Safe, imaginative spaces that grow with your child — from nursery to teenage retreat.</div><div class="svc-meta"><div class="svc-price">From ₹2,50,000</div><div class="svc-duration">3–4 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="residential"><div class="svc-art"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=85&auto=format&fit=crop" alt="Walk-in Wardrobe"><div class="svc-rating">★ 4.8 · 29</div></div><div class="svc-label"><div class="svc-label-title">Walk-in Wardrobes</div><div class="svc-label-sub">From ₹4L · 4–6 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Storage Design</div><div class="svc-title">Walk-in Wardrobes</div><div class="svc-desc">Bespoke wardrobe systems in lacquered wood, brushed brass and full-height mirrors.</div><div class="svc-meta"><div class="svc-price">From ₹4,00,000</div><div class="svc-duration">4–6 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+    </div>
+  </div>
+
+  <!-- KITCHENS -->
+  <div class="svc-cat-block" data-category="kitchen">
+    <div class="svc-cat-header"><div class="svc-cat-title">Kitchens &amp; <em>Dining</em></div><div class="svc-cat-count">6 Services</div></div>
+    <div class="services-grid reveal">
+      <div class="svc-card" data-cat="kitchen"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=700&q=85&auto=format&fit=crop" alt="Modular Kitchen"><div class="svc-badge">New</div><div class="svc-rating">★ 4.9 · 31</div></div><div class="svc-label"><div class="svc-label-title">Modular Kitchens</div><div class="svc-label-sub">From ₹6L · 4–8 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Culinary Design</div><div class="svc-title">Modular Kitchens</div><div class="svc-desc">German hardware, quartz countertops, smart storage and finishes that stand the test of time.</div><div class="svc-meta"><div class="svc-price">From ₹6,00,000</div><div class="svc-duration">4–8 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="kitchen"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=700&q=85&auto=format&fit=crop" alt="Luxury Kitchen"><div class="svc-badge premium">Premium</div><div class="svc-rating">★ 5.0 · 12</div></div><div class="svc-label"><div class="svc-label-title">Luxury Kitchens</div><div class="svc-label-sub">From ₹12L · 8–12 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Chef's Kitchen</div><div class="svc-title">Luxury Kitchens</div><div class="svc-desc">Calacatta marble islands, Gaggenau appliances and hand-painted cabinetry.</div><div class="svc-meta"><div class="svc-price">From ₹12,00,000</div><div class="svc-duration">8–12 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="kitchen"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=700&q=85&auto=format&fit=crop" alt="Open Kitchen"><div class="svc-rating">★ 4.7 · 18</div></div><div class="svc-label"><div class="svc-label-title">Open Kitchens</div><div class="svc-label-sub">From ₹7L · 5–9 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Social Cooking</div><div class="svc-title">Open Plan Kitchen</div><div class="svc-desc">Seamlessly integrated with living areas — island counters, breakfast bars and statement hoods.</div><div class="svc-meta"><div class="svc-price">From ₹7,00,000</div><div class="svc-duration">5–9 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="kitchen"><div class="svc-art"><img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=700&q=85&auto=format&fit=crop" alt="Dining Room"><div class="svc-rating">★ 4.8 · 24</div></div><div class="svc-label"><div class="svc-label-title">Formal Dining Rooms</div><div class="svc-label-sub">From ₹4L · 3–5 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Dining Design</div><div class="svc-title">Formal Dining Room</div><div class="svc-desc">Statement dining tables, bespoke sideboards and ambient chandelier lighting for memorable meals.</div><div class="svc-meta"><div class="svc-price">From ₹4,00,000</div><div class="svc-duration">3–5 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="kitchen"><div class="svc-art"><img src="https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?w=700&q=85&auto=format&fit=crop" alt="Breakfast Nook"><div class="svc-rating">★ 4.6 · 15</div></div><div class="svc-label"><div class="svc-label-title">Breakfast Nooks</div><div class="svc-label-sub">From ₹1.5L · 2–3 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Compact Dining</div><div class="svc-title">Breakfast Nooks</div><div class="svc-desc">Cozy built-in banquette seating and custom joinery for the perfect morning ritual corner.</div><div class="svc-meta"><div class="svc-price">From ₹1,50,000</div><div class="svc-duration">2–3 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="kitchen"><div class="svc-art"><img src="https://images.unsplash.com/photo-1630699144867-37acec97df5a?w=700&q=85&auto=format&fit=crop" alt="Home Bar"><div class="svc-badge new">Trending</div><div class="svc-rating">★ 4.9 · 8</div></div><div class="svc-label"><div class="svc-label-title">Home Bars &amp; Wine Rooms</div><div class="svc-label-sub">From ₹5L · 4–6 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Entertainment</div><div class="svc-title">Home Bars &amp; Wine</div><div class="svc-desc">Backlit display shelves, stone countertops and climate-controlled wine storage.</div><div class="svc-meta"><div class="svc-price">From ₹5,00,000</div><div class="svc-duration">4–6 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+    </div>
+  </div>
+
+  <!-- WELLNESS -->
+  <div class="svc-cat-block" data-category="wellness">
+    <div class="svc-cat-header"><div class="svc-cat-title">Wellness &amp; <em>Bathrooms</em></div><div class="svc-cat-count">5 Services</div></div>
+    <div class="services-grid reveal">
+      <div class="svc-card" data-cat="wellness"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=700&q=85&auto=format&fit=crop" alt="Spa Bathroom"><div class="svc-badge">Most Loved</div><div class="svc-rating">★ 4.9 · 29</div></div><div class="svc-label"><div class="svc-label-title">Spa Bathrooms</div><div class="svc-label-sub">From ₹5L · 4–7 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Wellness Design</div><div class="svc-title">Spa Bathrooms</div><div class="svc-desc">Natural stone, rainfall showers, heated floors and bespoke vanity units.</div><div class="svc-meta"><div class="svc-price">From ₹5,00,000</div><div class="svc-duration">4–7 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="wellness"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=700&q=85&auto=format&fit=crop" alt="Ensuite"><div class="svc-badge premium">Premium</div><div class="svc-rating">★ 5.0 · 7</div></div><div class="svc-label"><div class="svc-label-title">Master Ensuites</div><div class="svc-label-sub">From ₹8L · 6–10 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Ultra Luxury</div><div class="svc-title">Master Ensuites</div><div class="svc-desc">Freestanding baths, dual vanities in onyx and full-height book-matched stone walls.</div><div class="svc-meta"><div class="svc-price">From ₹8,00,000</div><div class="svc-duration">6–10 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="wellness"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=700&q=85&auto=format&fit=crop" alt="Powder Room"><div class="svc-rating">★ 4.8 · 21</div></div><div class="svc-label"><div class="svc-label-title">Powder Rooms</div><div class="svc-label-sub">From ₹2L · 2–4 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Statement Spaces</div><div class="svc-title">Powder Rooms</div><div class="svc-desc">Small but mighty — dramatic wallcoverings, sculptural basins and ambient lighting.</div><div class="svc-meta"><div class="svc-price">From ₹2,00,000</div><div class="svc-duration">2–4 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="wellness"><div class="svc-art"><img src="https://images.unsplash.com/photo-1571898223973-a8498b6d5a7e?w=700&q=85&auto=format&fit=crop" alt="Home Gym"><div class="svc-badge new">New</div><div class="svc-rating">★ 4.7 · 13</div></div><div class="svc-label"><div class="svc-label-title">Home Gyms</div><div class="svc-label-sub">From ₹6L · 5–8 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Fitness Design</div><div class="svc-title">Home Gyms</div><div class="svc-desc">Performance flooring, mirrored walls, equipment zones and recovery areas.</div><div class="svc-meta"><div class="svc-price">From ₹6,00,000</div><div class="svc-duration">5–8 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="wellness"><div class="svc-art"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=700&q=85&auto=format&fit=crop" alt="Meditation Room"><div class="svc-rating">★ 4.9 · 10</div></div><div class="svc-label"><div class="svc-label-title">Meditation Rooms</div><div class="svc-label-sub">From ₹3L · 3–5 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Mindful Design</div><div class="svc-title">Meditation Rooms</div><div class="svc-desc">Sensory-minimal sanctuaries with natural textures, soft acoustics and restorative lighting.</div><div class="svc-meta"><div class="svc-price">From ₹3,00,000</div><div class="svc-duration">3–5 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+    </div>
+  </div>
+
+  <!-- COMMERCIAL -->
+  <div class="svc-cat-block" data-category="commercial">
+    <div class="svc-cat-header"><div class="svc-cat-title">Commercial &amp; <em>Work</em> Spaces</div><div class="svc-cat-count">5 Services</div></div>
+    <div class="services-grid reveal">
+      <div class="svc-card" data-cat="commercial"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&q=85&auto=format&fit=crop" alt="Office"><div class="svc-badge">Enterprise</div><div class="svc-rating">★ 4.8 · 16</div></div><div class="svc-label"><div class="svc-label-title">Corporate Offices</div><div class="svc-label-sub">From ₹15L · 10–16 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Commercial Design</div><div class="svc-title">Corporate Offices</div><div class="svc-desc">Workplaces that attract talent and impress clients — brand-aligned and beautifully finished.</div><div class="svc-meta"><div class="svc-price">From ₹15,00,000</div><div class="svc-duration">10–16 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="commercial"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=700&q=85&auto=format&fit=crop" alt="Home Office"><div class="svc-rating">★ 4.7 · 22</div></div><div class="svc-label"><div class="svc-label-title">Home Offices</div><div class="svc-label-sub">From ₹4L · 3–6 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Productivity Design</div><div class="svc-title">Home Offices</div><div class="svc-desc">Spaces that inspire focus and creativity — ergonomic planning and refined aesthetics.</div><div class="svc-meta"><div class="svc-price">From ₹4,00,000</div><div class="svc-duration">3–6 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="commercial"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=700&q=85&auto=format&fit=crop" alt="Retail"><div class="svc-badge new">Retail</div><div class="svc-rating">★ 4.8 · 9</div></div><div class="svc-label"><div class="svc-label-title">Boutique Retail</div><div class="svc-label-sub">From ₹10L · 8–12 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Retail Design</div><div class="svc-title">Boutique Retail</div><div class="svc-desc">Immersive retail environments that tell your brand story and convert browsers into buyers.</div><div class="svc-meta"><div class="svc-price">From ₹10,00,000</div><div class="svc-duration">8–12 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="commercial"><div class="svc-art"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=85&auto=format&fit=crop" alt="Restaurant"><div class="svc-rating">★ 4.9 · 7</div></div><div class="svc-label"><div class="svc-label-title">Restaurants &amp; Cafés</div><div class="svc-label-sub">From ₹12L · 10–14 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Hospitality Design</div><div class="svc-title">Restaurants &amp; Cafés</div><div class="svc-desc">Atmospheric dining environments — from intimate bistros to flagship fine-dining.</div><div class="svc-meta"><div class="svc-price">From ₹12,00,000</div><div class="svc-duration">10–14 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="commercial"><div class="svc-art"><img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=700&q=85&auto=format&fit=crop" alt="Hotel"><div class="svc-badge premium">Premium</div><div class="svc-rating">★ 5.0 · 4</div></div><div class="svc-label"><div class="svc-label-title">Hotels &amp; Resorts</div><div class="svc-label-sub">From ₹25L · 16–24 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Hospitality Design</div><div class="svc-title">Hotels &amp; Resorts</div><div class="svc-desc">Lobby design, room styling and F&amp;B interiors that define a luxury guest experience.</div><div class="svc-meta"><div class="svc-price">From ₹25,00,000</div><div class="svc-duration">16–24 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+    </div>
+  </div>
+
+  <!-- OUTDOOR -->
+  <div class="svc-cat-block" data-category="outdoor">
+    <div class="svc-cat-header"><div class="svc-cat-title">Outdoor &amp; <em>Alfresco</em> Living</div><div class="svc-cat-count">5 Services</div></div>
+    <div class="services-grid reveal">
+      <div class="svc-card" data-cat="outdoor"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1600047509782-20d39509f26d?w=700&q=85&auto=format&fit=crop" alt="Terrace"><div class="svc-badge">Popular</div><div class="svc-rating">★ 4.8 · 18</div></div><div class="svc-label"><div class="svc-label-title">Terraces &amp; Balconies</div><div class="svc-label-sub">From ₹7L · 6–10 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Alfresco Design</div><div class="svc-title">Terraces &amp; Balconies</div><div class="svc-desc">Pergolas, outdoor kitchens, weather-proof luxury furnishings and landscape lighting.</div><div class="svc-meta"><div class="svc-price">From ₹7,00,000</div><div class="svc-duration">6–10 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="outdoor"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=700&q=85&auto=format&fit=crop" alt="Garden"><div class="svc-rating">★ 4.7 · 11</div></div><div class="svc-label"><div class="svc-label-title">Garden Landscapes</div><div class="svc-label-sub">From ₹8L · 6–10 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Landscape Design</div><div class="svc-title">Garden Landscapes</div><div class="svc-desc">Curated planting schemes, water features and sculptural hardscaping for your private garden.</div><div class="svc-meta"><div class="svc-price">From ₹8,00,000</div><div class="svc-duration">6–10 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="outdoor"><div class="svc-art tall"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=700&q=85&auto=format&fit=crop" alt="Pool"><div class="svc-badge premium">Premium</div><div class="svc-rating">★ 4.9 · 6</div></div><div class="svc-label"><div class="svc-label-title">Pool &amp; Cabana Areas</div><div class="svc-label-sub">From ₹18L · 12–18 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Resort Living</div><div class="svc-title">Pool &amp; Cabana</div><div class="svc-desc">Infinity pools, teak decking, shaded cabanas and outdoor shower structures.</div><div class="svc-meta"><div class="svc-price">From ₹18,00,000</div><div class="svc-duration">12–18 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="outdoor"><div class="svc-art"><img src="https://images.unsplash.com/photo-1544984243-ec57ea16fe25?w=700&q=85&auto=format&fit=crop" alt="Courtyard"><div class="svc-rating">★ 4.8 · 9</div></div><div class="svc-label"><div class="svc-label-title">Courtyards</div><div class="svc-label-sub">From ₹6L · 5–8 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Traditional Design</div><div class="svc-title">Courtyard Design</div><div class="svc-desc">Traditional aangan transformed into tranquil outdoor rooms with modern comfort and heritage character.</div><div class="svc-meta"><div class="svc-price">From ₹6,00,000</div><div class="svc-duration">5–8 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+      <div class="svc-card" data-cat="outdoor"><div class="svc-art"><img src="https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?w=700&q=85&auto=format&fit=crop" alt="Rooftop"><div class="svc-badge new">Trending</div><div class="svc-rating">★ 4.8 · 14</div></div><div class="svc-label"><div class="svc-label-title">Rooftop Lounges</div><div class="svc-label-sub">From ₹9L · 7–10 Weeks</div></div><div class="svc-overlay"></div><div class="svc-body"><div class="svc-tag-inner">Sky Living</div><div class="svc-title">Rooftop Lounges</div><div class="svc-desc">Fire pits, sky bars, lounge seating and panoramic city views.</div><div class="svc-meta"><div class="svc-price">From ₹9,00,000</div><div class="svc-duration">7–10 Weeks</div></div><a href="#cta" class="svc-cta-btn">Book Consultation</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO — MASONRY -->
+<section id="portfolio">
+  <div class="port-top reveal">
+    <div>
+      <div class="sec-tag">Selected Projects</div>
+      <h2 class="sec-h2" style="color:var(--white);">Recent <em style="color:var(--gold-pale);">Work</em></h2>
+    </div>
+    <div style="display:flex;flex-direction:column;align-items:flex-end;gap:14px;">
+      <a href="#cta" class="btn-ghost" style="font-size:.62rem;">View All Projects</a>
+      <div class="port-filters">
+        <button class="pf-btn active" onclick="filterPort(this,'all')">All</button>
+        <button class="pf-btn" onclick="filterPort(this,'residential')">Residential</button>
+        <button class="pf-btn" onclick="filterPort(this,'commercial')">Commercial</button>
+        <button class="pf-btn" onclick="filterPort(this,'outdoor')">Outdoor</button>
+      </div>
+    </div>
+  </div>
+  <div class="port-masonry reveal" id="portGrid">
+    <div class="port-item" data-pcat="residential"><div class="port-art"><img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=600&q=85&auto=format&fit=crop" alt="Living Room"></div><div class="port-item-overlay"></div><div class="port-item-info"><div class="pii-cat">Living Room · Banjara Hills</div><div class="pii-title">The Meraki Residence</div><div class="pii-area">3,200 sq ft</div></div></div>
+    <div class="port-item" data-pcat="residential"><div class="port-art"><img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=600&q=85&auto=format&fit=crop" alt="Bedroom" style="margin-bottom:0"></div><div class="port-item-overlay"></div><div class="port-item-info"><div class="pii-cat">Bedroom · Film Nagar</div><div class="pii-title">The Velvet Retreat</div><div class="pii-area">Master Suite</div></div></div>
+    <div class="port-item" data-pcat="commercial"><div class="port-art"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=85&auto=format&fit=crop" alt="Office"></div><div class="port-item-overlay"></div><div class="port-item-info"><div class="pii-cat">Office · Gachibowli</div><div class="pii-title">The Scholar's Study</div><div class="pii-area">850 sq ft</div></div></div>
+    <div class="port-item" data-pcat="residential"><div class="port-art"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=85&auto=format&fit=crop" alt="Bathroom"></div><div class="port-item-overlay"></div><div class="port-item-info"><div class="pii-cat">Bathroom · Jubilee Hills</div><div class="pii-title">Alabaster Bath Suite</div><div class="pii-area">Ensuite</div></div></div>
+    <div class="port-item" data-pcat="commercial"><div class="port-art"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=85&auto=format&fit=crop" alt="Restaurant"></div><div class="port-item-overlay"></div><div class="port-item-info"><div class="pii-cat">Restaurant · Hitech City</div><div class="pii-title">Aurelia Fine Dining</div><div class="pii-area">4,000 sq ft</div></div></div>
+    <div class="port-item" data-pcat="outdoor"><div class="port-art"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=85&auto=format&fit=crop" alt="Pool"></div><div class="port-item-overlay"></div><div class="port-item-info"><div class="pii-cat">Pool Area · Shankarpally</div><div class="pii-title">The Infinity Estate</div><div class="pii-area">Resort Style</div></div></div>
+    <div class="port-item" data-pcat="residential"><div class="port-art"><img src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=600&q=85&auto=format&fit=crop" alt="Kitchen"></div><div class="port-item-overlay"></div><div class="port-item-info"><div class="pii-cat">Kitchen · Kondapur</div><div class="pii-title">Obsidian Kitchen</div><div class="pii-area">Open Plan</div></div></div>
+    <div class="port-item" data-pcat="outdoor"><div class="port-art"><img src="https://images.unsplash.com/photo-1600047509782-20d39509f26d?w=600&q=85&auto=format&fit=crop" alt="Terrace"></div><div class="port-item-overlay"></div><div class="port-item-info"><div class="pii-cat">Terrace · Madhapur</div><div class="pii-title">Sky Garden Lounge</div><div class="pii-area">Penthouse</div></div></div>
+    <div class="port-item" data-pcat="residential"><div class="port-art"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=85&auto=format&fit=crop" alt="Living Room 2"></div><div class="port-item-overlay"></div><div class="port-item-info"><div class="pii-cat">Living Room · Kavuri Hills</div><div class="pii-title">Casa Luminara</div><div class="pii-area">2,800 sq ft</div></div></div>
+  </div>
+</section>
+
+<!-- MOOD QUIZ -->
+<section id="quiz">
+  <div class="sec-top reveal">
+    <div class="sec-tag">Discover Your Style</div>
+    <h2 class="sec-h2" style="color:var(--white);">Your Design <em style="color:var(--gold-pale);">DNA</em></h2>
+    <p style="font-size:.83rem;color:var(--muted);font-weight:300;max-width:420px;margin:16px auto 0;line-height:1.85;">Answer 3 quick questions and we'll reveal your interior design personality and recommend the perfect services.</p>
+  </div>
+  <div class="quiz-inner reveal">
+    <!-- Step 1 -->
+    <div class="quiz-step active" id="qs1">
+      <div class="quiz-progress"><div class="qp-dot done"></div><div class="qp-dot"></div><div class="qp-dot"></div></div>
+      <div class="quiz-q">How do you feel most comfortable at home?</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="quizSelect(this,1)"><img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=400&q=70&auto=format&fit=crop" alt="Minimal"><div class="quiz-opt-label">Calm & Minimal</div><div class="quiz-opt-sub">Clean lines, negative space, few objects</div></div>
+        <div class="quiz-opt" onclick="quizSelect(this,1)"><img src="https://images.unsplash.com/photo-1616137466211-f939a420be84?w=400&q=70&auto=format&fit=crop" alt="Luxurious"><div class="quiz-opt-label">Rich & Layered</div><div class="quiz-opt-sub">Textures, art, warm lighting, drama</div></div>
+        <div class="quiz-opt" onclick="quizSelect(this,1)"><img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=400&q=70&auto=format&fit=crop" alt="Open"><div class="quiz-opt-label">Open & Social</div><div class="quiz-opt-sub">Flow between rooms, entertaining-ready</div></div>
+        <div class="quiz-opt" onclick="quizSelect(this,1)"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=400&q=70&auto=format&fit=crop" alt="Natural"><div class="quiz-opt-label">Natural & Serene</div><div class="quiz-opt-sub">Organic materials, plants, soft light</div></div>
+      </div>
+    </div>
+    <!-- Step 2 -->
+    <div class="quiz-step" id="qs2">
+      <div class="quiz-progress"><div class="qp-dot done"></div><div class="qp-dot done"></div><div class="qp-dot"></div></div>
+      <div class="quiz-q">Which palette speaks to you most?</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="quizSelect(this,2)"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=400&q=70&auto=format&fit=crop" alt="Warm"><div class="quiz-opt-label">Warm Neutrals</div><div class="quiz-opt-sub">Cream, sand, amber, terracotta</div></div>
+        <div class="quiz-opt" onclick="quizSelect(this,2)"><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=400&q=70&auto=format&fit=crop" alt="Dark"><div class="quiz-opt-label">Deep & Moody</div><div class="quiz-opt-sub">Charcoal, navy, emerald, black</div></div>
+        <div class="quiz-opt" onclick="quizSelect(this,2)"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=400&q=70&auto=format&fit=crop" alt="Light"><div class="quiz-opt-label">Soft & Airy</div><div class="quiz-opt-sub">White, blush, pale grey, sage</div></div>
+        <div class="quiz-opt" onclick="quizSelect(this,2)"><img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=400&q=70&auto=format&fit=crop" alt="Bold"><div class="quiz-opt-label">Bold Contrasts</div><div class="quiz-opt-sub">Black & white, gold accents, graphic</div></div>
+      </div>
+    </div>
+    <!-- Step 3 -->
+    <div class="quiz-step" id="qs3">
+      <div class="quiz-progress"><div class="qp-dot done"></div><div class="qp-dot done"></div><div class="qp-dot done"></div></div>
+      <div class="quiz-q">What's your priority in a redesign?</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="quizSelect(this,3)"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&q=70&auto=format&fit=crop" alt="Entertain"><div class="quiz-opt-label">To Impress Guests</div><div class="quiz-opt-sub">Statement pieces, grand spaces</div></div>
+        <div class="quiz-opt" onclick="quizSelect(this,3)"><img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=400&q=70&auto=format&fit=crop" alt="Rest"><div class="quiz-opt-label">A Personal Retreat</div><div class="quiz-opt-sub">Comfort, rest, private sanctuary</div></div>
+        <div class="quiz-opt" onclick="quizSelect(this,3)"><img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=400&q=70&auto=format&fit=crop" alt="Work"><div class="quiz-opt-label">Productivity</div><div class="quiz-opt-sub">Focused, organised, inspiring</div></div>
+        <div class="quiz-opt" onclick="quizSelect(this,3)"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=400&q=70&auto=format&fit=crop" alt="Family"><div class="quiz-opt-label">Family Life</div><div class="quiz-opt-sub">Practical, durable, warm</div></div>
+      </div>
+    </div>
+    <!-- Result -->
+    <div class="quiz-step" id="qs-result">
+      <div class="quiz-result">
+        <div class="sec-tag" style="text-align:center;">Your Style is</div>
+        <div class="qr-style" id="qrStyle">The Quiet Luxurian</div>
+        <div class="qr-desc" id="qrDesc">You crave spaces that feel hotel-like but personal — rich textures, layered warmth, and considered detail. Our Master Bedroom and Spa Bathroom services are a perfect match.</div>
+        <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+          <a href="#services" class="btn-gold">Explore Matched Services</a>
+          <button class="btn-ghost" onclick="restartQuiz()" style="background:none;border:1px solid rgba(253,250,244,.25);color:rgba(253,250,244,.65);padding:16px 32px;font-size:.68rem;letter-spacing:3px;text-transform:uppercase;cursor:none;font-family:'DM Sans',sans-serif;">Retake Quiz</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="sec-top reveal">
+    <div class="sec-tag">Why FORME</div>
+    <h2 class="sec-h2">The <em style="color:var(--green);">Difference</em></h2>
+  </div>
+  <div class="why-grid reveal">
+    <div class="why-item"><div class="why-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div><div class="why-title">3D Visualization</div><div class="why-desc">See your space before a single nail is driven. Photorealistic renders included in every project.</div></div>
+    <div class="why-item"><div class="why-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div class="why-title">On-Time Delivery</div><div class="why-desc">98% of our projects are delivered on schedule. We set realistic timelines and honour them.</div></div>
+    <div class="why-item"><div class="why-icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div><div class="why-title">2-Year Warranty</div><div class="why-desc">Comprehensive warranty on all furniture, fittings, and workmanship. Your peace of mind.</div></div>
+    <div class="why-item"><div class="why-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div class="why-title">Dedicated Team</div><div class="why-desc">One senior designer and one project manager assigned exclusively to your project.</div></div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="sec-top reveal">
+    <div class="sec-tag">How We Work</div>
+    <h2 class="sec-h2" style="color:var(--white);">The <em style="color:var(--gold-pale);">Process</em></h2>
+  </div>
+  <div class="process-grid reveal">
+    <div class="proc-item"><div class="proc-num">01</div><div class="proc-title">Discovery</div><div class="proc-desc">A deep conversation about your life, your tastes, and your vision. We listen more than we talk.</div><div class="proc-arrow"></div></div>
+    <div class="proc-item"><div class="proc-num">02</div><div class="proc-title">Concept & Design</div><div class="proc-desc">Mood boards, spatial plans, material palettes and 3D renders that bring the vision to vivid life.</div><div class="proc-arrow"></div></div>
+    <div class="proc-item"><div class="proc-num">03</div><div class="proc-title">Procurement</div><div class="proc-desc">We source, specify, and manage every furniture piece, material, and fixture through our global network.</div><div class="proc-arrow"></div></div>
+    <div class="proc-item"><div class="proc-num">04</div><div class="proc-title">Delivery & Styling</div><div class="proc-desc">Expert installation, final styling, and the moment you walk in and it takes your breath away.</div></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="sec-top reveal">
+    <div class="sec-tag">Client Words</div>
+    <h2 class="sec-h2" style="color:var(--white);">What They <em style="color:var(--gold-pale);">Say</em></h2>
+  </div>
+  <div class="test-featured reveal">
+    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=700&q=80&auto=format&fit=crop" alt="Featured project">
+    <div class="tf-right">
+      <div class="test-stars">★★★★★</div>
+      <div class="test-quote-mark">"</div>
+      <p class="test-text">"FORME transformed our penthouse into something we didn't dare dream of. Every material was perfect — from the Kashmir limestone floors to the custom joinery. They listened and delivered far beyond imagination. Our home is now published in Architectural Digest."</p>
+      <div class="test-author">
+        <div class="test-avatar ta1">AR</div>
+        <div><div class="test-name">Arjun Reddy</div><div class="test-role">Penthouse, Banjara Hills · 4,500 sq ft</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="test-grid-small reveal">
+    <div class="test-card-sm"><div class="test-stars">★★★★★</div><div class="test-quote-mark" style="font-size:3rem;">"</div><p class="test-text" style="font-size:1rem;">"Our kitchen and dining are now the heart of our home. Guests always ask who designed it. The way light plays off surfaces at different times of day — remarkable craftsmanship."</p><div class="test-author"><div class="test-avatar ta2">PM</div><div><div class="test-name">Priya Mehta</div><div class="test-role">Villa, Jubilee Hills</div></div></div></div>
+    <div class="test-card-sm"><div class="test-stars">★★★★★</div><div class="test-quote-mark" style="font-size:3rem;">"</div><p class="test-text" style="font-size:1rem;">"They designed our entire office and it changed how our team feels at work. Productivity is up, and every client who visits comments on the environment. Worth every rupee."</p><div class="test-author"><div class="test-avatar ta3">SK</div><div><div class="test-name">Suresh Kumar</div><div class="test-role">Corporate Office, Hitech City</div></div></div></div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+  <div class="sec-top reveal">
+    <div class="sec-tag">Our Designers</div>
+    <h2 class="sec-h2" style="color:var(--white);">The <em style="color:var(--gold-pale);">Minds</em> Behind It</h2>
+  </div>
+  <div class="team-grid reveal">
+    <div class="team-card">
+      <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80&auto=format&fit=crop" alt="Lead Designer">
+      <div class="team-overlay"></div>
+      <div class="team-info">
+        <div class="team-name">Aisha Mehrotra</div>
+        <div class="team-role">Founder & Principal Designer</div>
+        <div class="team-bio">12 years crafting luxury spaces across Hyderabad. Trained at NID Ahmedabad and École Boulle, Paris.</div>
+      </div>
+    </div>
+    <div class="team-card">
+      <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=80&auto=format&fit=crop" alt="Commercial Designer">
+      <div class="team-overlay"></div>
+      <div class="team-info">
+        <div class="team-name">Rahul Nair</div>
+        <div class="team-role">Senior Commercial Designer</div>
+        <div class="team-bio">Specialises in hospitality and retail design. Led projects for leading F&B groups across South India.</div>
+      </div>
+    </div>
+    <div class="team-card">
+      <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=600&q=80&auto=format&fit=crop" alt="Residential Designer">
+      <div class="team-overlay"></div>
+      <div class="team-info">
+        <div class="team-name">Deepa Krishnan</div>
+        <div class="team-role">Lead Residential Designer</div>
+        <div class="team-bio">Known for deeply personal, material-rich homes. Featured in Better Homes India three times.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRESS -->
+<div id="press" class="reveal">
+  <div class="press-inner">
+    <span class="press-label">As Featured In</span>
+    <div class="press-sep"></div>
+    <div class="press-logos">
+      <span class="press-logo">Architectural Digest</span>
+      <span class="press-logo">Elle Décor</span>
+      <span class="press-logo">Condé Nast</span>
+      <span class="press-logo">Better Homes India</span>
+      <span class="press-logo">Dezeen</span>
+      <span class="press-logo">The Hindu</span>
+    </div>
+  </div>
+</div>
+
+<!-- LOCATION -->
+<section id="location">
+  <div class="location-inner">
+    <div class="loc-left reveal">
+      <div class="sec-tag">Find Us</div>
+      <h2 class="loc-title">Visit Our<br><em>Design Studio</em></h2>
+      <p class="loc-desc">Our studio in Jubilee Hills is a curated space where you can experience our material library, meet our team, and begin your project journey in person.</p>
+      <div class="loc-details">
+        <div class="loc-row"><div class="loc-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><div class="loc-row-label">Address</div><div class="loc-row-val">12, Design District, Road No. 36<br>Jubilee Hills, Hyderabad — 500033</div></div></div>
+        <div class="loc-row"><div class="loc-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l1.06-1.06a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16z"/></svg></div><div><div class="loc-row-label">Phone</div><div class="loc-row-val">+91 40 4567 8901<br>+91 98765 43210</div></div></div>
+        <div class="loc-row"><div class="loc-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div><div class="loc-row-label">Email</div><div class="loc-row-val">hello@formestudio.in</div></div></div>
+      </div>
+      <div class="loc-hours"><div class="loc-hours-title">Studio Hours</div><div class="loc-hour-row"><span>Monday – Friday</span><span>10:00 AM – 7:00 PM</span></div><div class="loc-hour-row"><span>Saturday</span><span>10:00 AM – 5:00 PM</span></div><div class="loc-hour-row"><span>Sunday</span><span>By Appointment Only</span></div></div>
+      <a class="get-directions" href="https://maps.google.com/?q=Jubilee+Hills+Hyderabad" target="_blank"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Get Directions</a>
+    </div>
+    <div class="loc-map-wrap reveal">
+      <div class="loc-map-label">FORME Studio · Jubilee Hills</div>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.6278538682604!2d78.40686731487598!3d17.432300588057027!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9722c40f59c5%3A0x63b3e4e9e5c6e4c3!2sJubilee%20Hills%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="FORME Studio Location"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="cta-bg"><img src="https://images.unsplash.com/photo-1600210491892-03d54741d57a?w=1600&q=80&auto=format&fit=crop" alt="Luxury interior"><div class="cta-overlay"></div><div class="cta-accent-top"></div></div>
+  <div class="cta-content reveal">
+    <div class="sec-tag" style="justify-content:center;display:flex;">Begin Your Project</div>
+    <h2 class="cta-h2">Your dream space<br>awaits <em>you</em></h2>
+    <p class="cta-sub">Leave your email and we'll schedule a complimentary 30-minute discovery call with our lead designer — no obligation, just a conversation about your vision.</p>
+    <div class="cta-form">
+      <input class="cta-input" type="email" placeholder="your@email.com" id="ctaEmail">
+      <button class="cta-submit" onclick="submitCta(this)">Request Consultation</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-top">
+    <div>
+      <div class="foot-brand">F<em>O</em>RME STUDIO</div>
+      <p class="foot-desc">Luxury interior design for homes and workplaces in Hyderabad. Crafting spaces of rare beauty since 2013.</p>
+      <div class="foot-socials">
+        <a class="foot-soc" href="#">in</a>
+        <a class="foot-soc" href="#">ig</a>
+        <a class="foot-soc" href="#">pi</a>
+        <a class="foot-soc" href="#">yt</a>
+      </div>
+    </div>
+    <div>
+      <div class="foot-col-title">Services</div>
+      <div class="foot-links"><a href="#">Living Rooms</a><a href="#">Bedrooms</a><a href="#">Kitchens</a><a href="#">Bathrooms</a><a href="#">Home Offices</a><a href="#">Outdoor Spaces</a></div>
+    </div>
+    <div>
+      <div class="foot-col-title">Studio</div>
+      <div class="foot-links"><a href="#">About</a><a href="#">Our Team</a><a href="#">Portfolio</a><a href="#">Press</a><a href="#">Careers</a></div>
+    </div>
+    <div>
+      <div class="foot-col-title">Contact</div>
+      <div class="foot-links"><a href="#">hello@formestudio.in</a><a href="#">+91 40 4567 8901</a><a href="#">12 Design District</a><a href="#">Jubilee Hills, Hyderabad</a></div>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 FORME Studio. All rights reserved.</span>
+    <span class="foot-badge">Crafted with precision in Hyderabad</span>
+  </div>
+</footer>
+<script src ="script.js"></script>
+</body>
+</html>
